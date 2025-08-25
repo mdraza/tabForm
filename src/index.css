@@ -22,3 +22,14 @@ body {
   background-color: #404040;
   color: #fff;
 }
+.btn {
+  margin-top: 50px;
+  cursor: pointer;
+}
+.btn button {
+  cursor: pointer;
+}
+.error {
+  display: block;
+  color: red;
+}
